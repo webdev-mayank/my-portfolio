@@ -1,0 +1,27 @@
+<div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
+              
+              <div className="bg-white/5 border border-white/10 rounded-xl p-4 hover:scale-105 transition duration-300">
+                <div className="text-violet-400 text-2xl mb-2">🔥</div>
+                <h4 className="text-white font-medium mb-1">Passionate Coder</h4>
+                <p className="text-gray-400 text-xs">
+                  Creating high-performance and scalable websites
+                </p>
+              </div>
+
+              <div className="bg-white/5 border border-white/10 rounded-xl p-4 hover:scale-105 transition duration-300">
+                <div className="text-blue-400 text-2xl mb-2">💡</div>
+                <h4 className="text-white font-medium mb-1">Creative Solutions</h4>
+                <p className="text-gray-400 text-xs">
+                  Turning ideas into engaging digital experiences
+                </p>
+              </div>
+
+              <div className="bg-white/5 border border-white/10 rounded-xl p-4 hover:scale-105 transition duration-300">
+                <div className="text-indigo-400 text-2xl mb-2">⚙️</div>
+                <h4 className="text-white font-medium mb-1">Modern Tech</h4>
+                <p className="text-gray-400 text-xs">
+                  Building with React, Tailwind CSS, and more
+                </p>
+              </div>
+
+            </div>
